@@ -1,2 +1,5 @@
 User-agent: *
 Disallow: /
+Allow: /og-image.png
+Allow: /apple-touch-icon.png
+Allow: /favicon.png
